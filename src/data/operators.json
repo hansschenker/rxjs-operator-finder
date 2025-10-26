@@ -1,0 +1,572 @@
+[
+  {
+    "Operator": "auditTime",
+    "category_key": "time-based-first-order",
+    "time_value_key": "time",
+    "further": "rate-limit trailing"
+  },
+  {
+    "Operator": "bufferTime",
+    "category_key": "time-based-first-order",
+    "time_value_key": "time",
+    "further": "time-batch"
+  },
+  {
+    "Operator": "debounceTime",
+    "category_key": "time-based-first-order",
+    "time_value_key": "time",
+    "further": "quiet-period"
+  },
+  {
+    "Operator": "delay",
+    "category_key": "time-based-first-order",
+    "time_value_key": "time",
+    "further": "delay"
+  },
+  {
+    "Operator": "observeOn",
+    "category_key": "time-based-first-order",
+    "time_value_key": "time",
+    "further": "scheduler"
+  },
+  {
+    "Operator": "sampleTime",
+    "category_key": "time-based-first-order",
+    "time_value_key": "time",
+    "further": "clocked sampling"
+  },
+  {
+    "Operator": "subscribeOn",
+    "category_key": "time-based-first-order",
+    "time_value_key": "time",
+    "further": "scheduler"
+  },
+  {
+    "Operator": "throttleTime",
+    "category_key": "time-based-first-order",
+    "time_value_key": "time",
+    "further": "leading throttle"
+  },
+  {
+    "Operator": "timeInterval",
+    "category_key": "time-based-first-order",
+    "time_value_key": "time",
+    "further": "timing metadata"
+  },
+  {
+    "Operator": "timeout",
+    "category_key": "time-based-first-order",
+    "time_value_key": "time",
+    "further": "timeout"
+  },
+  {
+    "Operator": "timestamp",
+    "category_key": "time-based-first-order",
+    "time_value_key": "time",
+    "further": "timing metadata"
+  },
+  {
+    "Operator": "audit",
+    "category_key": "time-based-higher-order",
+    "time_value_key": "time",
+    "further": "trailing (notifier)"
+  },
+  {
+    "Operator": "debounce",
+    "category_key": "time-based-higher-order",
+    "time_value_key": "time",
+    "further": "quiet-period (notifier)"
+  },
+  {
+    "Operator": "delayWhen",
+    "category_key": "time-based-higher-order",
+    "time_value_key": "time",
+    "further": "delay (notifier)"
+  },
+  {
+    "Operator": "sample",
+    "category_key": "time-based-higher-order",
+    "time_value_key": "time",
+    "further": "sampling (notifier)"
+  },
+  {
+    "Operator": "throttle",
+    "category_key": "time-based-higher-order",
+    "time_value_key": "time",
+    "further": "leading (notifier)"
+  },
+  {
+    "Operator": "timeoutWhen",
+    "category_key": "time-based-higher-order",
+    "time_value_key": "time",
+    "further": "timeout (notifier)"
+  },
+  {
+    "Operator": "timeoutWith",
+    "category_key": "time-based-higher-order",
+    "time_value_key": "time",
+    "further": "timeout \u2192 fallback"
+  },
+  {
+    "Operator": "windowTime",
+    "category_key": "time-based-higher-order",
+    "time_value_key": "time",
+    "further": "time-window"
+  },
+  {
+    "Operator": "buffer",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "batching"
+  },
+  {
+    "Operator": "bufferCount",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "batching"
+  },
+  {
+    "Operator": "combineLatest",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "combine-latest"
+  },
+  {
+    "Operator": "concat",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "sequential"
+  },
+  {
+    "Operator": "count",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "reduce"
+  },
+  {
+    "Operator": "defaultIfEmpty",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "query/defaults"
+  },
+  {
+    "Operator": "dematerialize",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "notification-shape"
+  },
+  {
+    "Operator": "distinct",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "uniqueness"
+  },
+  {
+    "Operator": "distinctUntilChanged",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "uniqueness"
+  },
+  {
+    "Operator": "distinctUntilKeyChanged",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "uniqueness"
+  },
+  {
+    "Operator": "elementAt",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "position"
+  },
+  {
+    "Operator": "every",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "query/defaults"
+  },
+  {
+    "Operator": "filter",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "filter"
+  },
+  {
+    "Operator": "find",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "query/defaults"
+  },
+  {
+    "Operator": "findIndex",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "query/defaults"
+  },
+  {
+    "Operator": "first",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "position"
+  },
+  {
+    "Operator": "forkJoin",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "complete-then-emit"
+  },
+  {
+    "Operator": "ignoreElements",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "suppress-values"
+  },
+  {
+    "Operator": "isEmpty",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "query/defaults"
+  },
+  {
+    "Operator": "last",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "position"
+  },
+  {
+    "Operator": "map",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "projection"
+  },
+  {
+    "Operator": "mapTo",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "projection"
+  },
+  {
+    "Operator": "materialize",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "notification-shape"
+  },
+  {
+    "Operator": "max",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "reduce"
+  },
+  {
+    "Operator": "merge",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "merge"
+  },
+  {
+    "Operator": "min",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "reduce"
+  },
+  {
+    "Operator": "multicast",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "multicasting"
+  },
+  {
+    "Operator": "pairwise",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "stateful"
+  },
+  {
+    "Operator": "partition",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "partition"
+  },
+  {
+    "Operator": "pluck",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "projection"
+  },
+  {
+    "Operator": "publish",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "multicasting"
+  },
+  {
+    "Operator": "publishBehavior",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "multicasting"
+  },
+  {
+    "Operator": "publishLast",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "multicasting"
+  },
+  {
+    "Operator": "publishReplay",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "multicasting"
+  },
+  {
+    "Operator": "race",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "race"
+  },
+  {
+    "Operator": "reduce",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "reduce"
+  },
+  {
+    "Operator": "scan",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "stateful"
+  },
+  {
+    "Operator": "share",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "multicasting"
+  },
+  {
+    "Operator": "single",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "position"
+  },
+  {
+    "Operator": "skip",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "slicing"
+  },
+  {
+    "Operator": "skipLast",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "slicing"
+  },
+  {
+    "Operator": "skipWhile",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "slicing"
+  },
+  {
+    "Operator": "startWith",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "sequential"
+  },
+  {
+    "Operator": "take",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "slicing"
+  },
+  {
+    "Operator": "takeLast",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "slicing"
+  },
+  {
+    "Operator": "takeWhile",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "slicing"
+  },
+  {
+    "Operator": "tap",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "side-effect"
+  },
+  {
+    "Operator": "toArray",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "collect"
+  },
+  {
+    "Operator": "withLatestFrom",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "combine-latest"
+  },
+  {
+    "Operator": "zip",
+    "category_key": "value-based-first-order",
+    "time_value_key": "value",
+    "further": "zip"
+  },
+  {
+    "Operator": "bufferToggle",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "buffer (notifier)"
+  },
+  {
+    "Operator": "bufferWhen",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "buffer (notifier)"
+  },
+  {
+    "Operator": "catchError",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "recover (catchError)"
+  },
+  {
+    "Operator": "combineLatestAll",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "combineLatestAll"
+  },
+  {
+    "Operator": "concatAll",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "queue (concat)"
+  },
+  {
+    "Operator": "concatMap",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "queue (concat)"
+  },
+  {
+    "Operator": "concatMapTo",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "queue (concat)"
+  },
+  {
+    "Operator": "exhaust",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "exhaust"
+  },
+  {
+    "Operator": "exhaustAll",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "exhaust"
+  },
+  {
+    "Operator": "exhaustMap",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "exhaust"
+  },
+  {
+    "Operator": "expand",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "expand"
+  },
+  {
+    "Operator": "mergeAll",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "merge"
+  },
+  {
+    "Operator": "mergeMap",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "merge"
+  },
+  {
+    "Operator": "mergeMapTo",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "merge"
+  },
+  {
+    "Operator": "mergeScan",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "accumulate (mergeScan)"
+  },
+  {
+    "Operator": "retryWhen",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "recover (retryWhen)"
+  },
+  {
+    "Operator": "skipUntil",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "gate"
+  },
+  {
+    "Operator": "switchAll",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "switch"
+  },
+  {
+    "Operator": "switchMap",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "switch"
+  },
+  {
+    "Operator": "switchMapTo",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "switch"
+  },
+  {
+    "Operator": "switchScan",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "accumulate (switchScan)"
+  },
+  {
+    "Operator": "takeUntil",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "gate"
+  },
+  {
+    "Operator": "window",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "window"
+  },
+  {
+    "Operator": "windowCount",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "window"
+  },
+  {
+    "Operator": "windowToggle",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "window"
+  },
+  {
+    "Operator": "windowWhen",
+    "category_key": "value-based-higher-order",
+    "time_value_key": "value",
+    "further": "window"
+  }
+]
